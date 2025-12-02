@@ -3,3 +3,4 @@ venv
 .github
 rubert-tiny2-russian-sentiment
 script.js
+onnx_model

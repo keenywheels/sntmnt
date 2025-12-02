@@ -1,5 +1,3 @@
-from contextlib import asynccontextmanager
-
 from fastapi import Depends, FastAPI
 
 from analyzer.core.sentiment import SentimentAnalyzer
@@ -27,7 +25,7 @@ async def analyze_sentiment(
 
     - **context**: Текст для анализа тональности
     """
-    sentiment_score = analyzer.get_sentiment(request.context)
+    sentiment_score = await analyzer.get_sentiment(request.context)
     return SentimentResponse(sentiment=sentiment_score)
 
 
